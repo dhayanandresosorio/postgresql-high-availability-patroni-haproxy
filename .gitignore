@@ -1,0 +1,22 @@
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporales
+*.tmp
+*.bak
+*.log
+
+# Variables locales / secretos
+.env
+*.local
+
+# Dumps y backups
+*.dump
+*.backup
+*.sql.gz
+
+# Docker local
+docker-data/
